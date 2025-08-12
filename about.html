@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KeshavSoft — About</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3 fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" class="brand-mark" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="24" height="24" rx="6" fill="var(--bs-primary)"></rect>
+          <path d="M7 12h10" stroke="white" stroke-width="1.6" stroke-linecap="round"></path>
+        </svg>
+        <span class="fw-bold">KeshavSoft</span>
+      </a>
+
+      <!-- <button class="btn btn-outline-secondary d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+        ☰
+      </button> -->
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary ms-lg-3">Get a Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- OFFCANVAS  -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="sidebarLabel">KeshvSoft</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <nav class="nav flex-column">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero d-flex align-items-center">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="display-6 fw-bold">About KeshvSoft</h1>
+          <p class="lead text-muted">We are a small team building simple, maintainable digital products for businesses. We value clarity, performance and a delightful UI.</p>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block">
+          <img src="assets/images/herosectionImg.png" alt="team" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / TWO-COLUMN -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-lg-6">
+          <h3>Our approach</h3>
+          <p class="text-muted">We focus on pragmatic designs that solve user problems. Using Bootstrap components as building blocks gives us consistent, tested UI patterns that scale as features grow.</p>
+
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2"><strong>Design-first</strong> — clear layouts and readable typography.</li>
+            <li class="mb-2"><strong>Component-driven</strong> — reuse and consistency across pages.</li>
+            <li class="mb-2"><strong>Performance</strong> — optimised images and minimal JS.</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Small team. Big impact.</h5>
+              <p class="card-text text-muted">From discovery to deployment, we collaborate closely so the final product reflects your needs.</p>
+              <a href="contact.html" class="btn btn-outline-primary">Talk to us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES  -->
+  <section id="services" class="py-5 bg-light">
+    <div class="container">
+      <h4 class="mb-4">Services we offer</h4>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm hover-rise">
+            <div class="card-body">
+              <h5 class="card-title">Custom Websites</h5>
+              <p class="card-text text-muted small">Landing pages, marketing sites and blogs — fast to load and easy to maintain.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm hover-rise">
+            <div class="card-body">
+              <h5 class="card-title">Web Applications</h5>
+              <p class="card-text text-muted small">Feature-rich single page apps and multi-page apps with clean UX.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm hover-rise">
+            <div class="card-body">
+              <h5 class="card-title">Dashboards & Admin</h5>
+              <p class="card-text text-muted small">Readable data layouts and lightweight charts for operations and analytics.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="py-5">
+    <div class="container">
+      <h4 class="mb-4">Core team</h4>
+      <div class="row g-3">
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card border-0 shadow-sm">
+            <img src="assets/images/person/p1.avif" class="card-img-top team-img-photos" alt="team member">
+            <div class="card-body">
+              <h6 class="mb-0">Lead Developer</h6>
+              <p class="small text-muted mb-0">Full-stack</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card border-0 shadow-sm">
+            <img src="assets/images/person/p2.avif" class="card-img-top team-img-photos" alt="team member">
+            <div class="card-body">
+              <h6 class="mb-0">Designer</h6>
+              <p class="small text-muted mb-0">UI/UX</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card border-0 shadow-sm">
+            <img src="assets/images/person/p3.avif" class="card-img-top team-img-photos" alt="team member">
+            <div class="card-body">
+              <h6 class="mb-0">Product</h6>
+              <p class="small text-muted mb-0">Strategy</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card border-0 shadow-sm">
+            <img src="assets/images/person/p4.avif" class="card-img-top team-img-photos" alt="team member">
+            <div class="card-body">
+              <h6 class="mb-0">QA & Ops</h6>
+              <p class="small text-muted mb-0">Reliability</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER  -->
+  <footer class="pt-5 pb-4 bg-white border-top">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" class="brand-mark" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="24" height="24" rx="6" fill="var(--bs-primary)"></rect>
+              <path d="M7 12h10" stroke="white" stroke-width="1.6" stroke-linecap="round"></path>
+            </svg>
+            <span class="ms-2 fw-bold">KeshavSoft</span>
+          </a>
+          <p class="text-muted small mb-0">We build beautiful, responsive web experiences for small businesses and fast growing startups.</p>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <h6 class="mb-2">Company</h6>
+          <ul class="list-unstyled small">
+            <li><a href="about.html" class="text-muted">About</a></li>
+            <li><a href="#" class="text-muted">Careers</a></li>
+            <li><a href="contact.html" class="text-muted">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h6 class="mb-2">Services</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#" class="text-muted">Websites</a></li>
+            <li><a href="#" class="text-muted">Web Apps</a></li>
+            <li><a href="#" class="text-muted">Dashboards</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h6 class="mb-2">Contact</h6>
+          <p class="small text-muted mb-0">Email: hello@keshvsoft.example</p>
+          <p class="small text-muted">Phone: +91 90000 00000</p>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center pt-4 mt-3 border-top small text-muted">
+        <div>© <span id="year-about"></span> KeshavSoft — All rights reserved.</div>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

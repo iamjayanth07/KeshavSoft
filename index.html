@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KeshavSoft — Home</title>
+
+  <!-- Bootstrap CSS  -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3 fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" class="brand-mark" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="24" height="24" rx="6" fill="var(--bs-primary)"></rect>
+          <path d="M7 12h10" stroke="white" stroke-width="1.6" stroke-linecap="round"></path>
+          <path d="M7 8h10" stroke="white" stroke-width="1.6" stroke-linecap="round"></path>
+        </svg>
+        <span class="fw-bold">KeshavSoft</span>
+      </a>
+
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary ms-lg-3">Get a Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- OFFCANVAS SIDEBAR -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="sidebarLabel">KeshvSoft</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <nav class="nav flex-column">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="about.html#services">Services</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <hr>
+      <p class="small text-muted">Modern UI using Bootstrap 5 — responsive and polished.</p>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero d-flex align-items-center">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-white">
+          <h1 class="display-5 fw-bold">Beautiful web experiences, built fast.</h1>
+          <p class="lead mb-4">We craft modern, responsive websites and webapps using clean Bootstrap 5 components — focused on usability and speed.</p>
+          <div class="d-flex gap-2 flex-wrap">
+            <a class="btn btn-lg btn-light btn-shadow" href="about.html">Learn More</a>
+            <a class="btn btn-lg btn-outline-light" href="contact.html">Request Quote</a>
+          </div>
+          <ul class="list-inline mt-4 text-white-50 small">
+            <li class="list-inline-item me-4"><strong>✅</strong> Responsive</li>
+            <li class="list-inline-item me-4"><strong>✅</strong> Clean HTML/CSS</li>
+            <li class="list-inline-item"><strong>✅</strong> Deployed-ready</li>
+          </ul>
+        </div>
+        <div class="col-lg-6 d-none d-lg-block">
+          <div class="mockup">
+            <img src="assets/images/herosectionImg.png" alt="workspace" class="img-fluid rounded">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center mb-4">
+        <div class="col-md-8">
+          <h2 class="h3">What we do</h2>
+          <p class="text-muted mb-0">Small business websites, dashboards, landing pages and internal tools — all responsive, accessible and easy to manage.</p>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="about.html#services" class="btn btn-link">See all services →</a>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <article class="card h-100 border-0 shadow-sm hover-rise">
+            <div class="card-body">
+              <div class="icon-circle mb-3">🌐</div>
+              <h5 class="card-title">Responsive Websites</h5>
+              <p class="card-text text-muted small">Fast, SEO-friendly static and dynamic websites tailored to your brand.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <article class="card h-100 border-0 shadow-sm hover-rise">
+            <div class="card-body">
+              <div class="icon-circle mb-3">⚙️</div>
+              <h5 class="card-title">Web Applications</h5>
+              <p class="card-text text-muted small">Custom web apps using modern best practices with clean UI composition.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <article class="card h-100 border-0 shadow-sm hover-rise">
+            <div class="card-body">
+              <div class="icon-circle mb-3">🧩</div>
+              <h5 class="card-title">Dashboards</h5>
+              <p class="card-text text-muted small">Admin dashboards and analytics layouts — readable and interactive.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <article class="card h-100 border-0 shadow-sm hover-rise">
+            <div class="card-body">
+              <div class="icon-circle mb-3">🔒</div>
+              <h5 class="card-title">Maintenance</h5>
+              <p class="card-text text-muted small">Updates, fixes and performance optimizations to keep things running smoothly.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS / ALBUM -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="h5 mb-0">Recent work</h3>
+        <a href="#" class="small">View portfolio →</a>
+      </div>
+
+      <div class="row g-3">
+        
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm hover-rise">
+            <img src="assets/images/client.png" class="card-img-top" alt="project">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Client Portal</h6>
+              <p class="card-text small text-muted">Secure portal for client interactions.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm hover-rise">
+            <img src="assets/images/dashboard.avif" class="card-img-top" alt="project">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Analytics Dashboard</h6>
+              <p class="card-text small text-muted">Interactive charts and insights.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm hover-rise">
+            <img src="assets/images/landingPage.jpeg" class="card-img-top" alt="project">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Landing Page</h6>
+              <p class="card-text small text-muted">Conversion-focused marketing page.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm hover-rise">
+            <img src="assets/images/ecommerce.jpg" class="card-img-top" alt="project">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Small e-commerce</h6>
+              <p class="card-text small text-muted">Simple catalog and checkout flow.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+
+  <section class="py-5">
+  <div class="container text-center">
+    <div class="p-4 rounded-3 p-lg-5 shadow-sm text-dark" style="background: linear-gradient(135deg, #e3f2fd, #bbdefb);">
+      <h4 class="mb-2 fw-bold">Ready to start your project?</h4>
+      <p class="mb-3 text-muted">Send requirements and we’ll provide a fast quote.</p>
+      <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="pt-5 pb-4 bg-white border-top">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <a href="index.html" class="d-flex align-items-center mb-2 text-decoration-none">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" class="brand-mark" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="24" height="24" rx="6" fill="var(--bs-primary)"></rect>
+              <path d="M7 12h10" stroke="white" stroke-width="1.6" stroke-linecap="round"></path>
+            </svg>
+            <span class="ms-2 fw-bold">KeshavSoft</span>
+          </a>
+          <p class="text-muted small mb-0">We build beautiful, responsive web experiences for small businesses and fast growing startups.</p>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <h6 class="mb-2">Company</h6>
+          <ul class="list-unstyled small">
+            <li><a href="about.html" class="text-muted">About</a></li>
+            <li><a href="#" class="text-muted">Careers</a></li>
+            <li><a href="contact.html" class="text-muted">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h6 class="mb-2">Services</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#" class="text-muted">Websites</a></li>
+            <li><a href="#" class="text-muted">Web Apps</a></li>
+            <li><a href="#" class="text-muted">Dashboards</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h6 class="mb-2">Contact</h6>
+          <p class="small text-muted mb-0">Email: hello@keshvsoft.example</p>
+          <p class="small text-muted">Phone: +91 90000 00000</p>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center pt-4 mt-3 border-top small text-muted">
+        <div>© <span id="year"></span> KeshavSoft — All rights reserved.</div>
+        
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Main JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
